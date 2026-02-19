@@ -4,10 +4,62 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>TypeScript Fundamentals Exercise</title>
+    <style>
+      :root {
+        --bg: #f4f7fb;
+        --card: #ffffff;
+        --text: #1f2937;
+        --muted: #5b6470;
+        --accent: #0f766e;
+        --border: #d8e1ea;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(160deg, #f4f7fb 0%, #eaf6f4 100%);
+        color: var(--text);
+      }
+      .page { max-width: 980px; margin: 0 auto; padding: 24px 16px 40px; }
+      .hero {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 18px;
+        margin-bottom: 16px;
+      }
+      h1 { margin: 0 0 8px; font-size: 1.7rem; }
+      .subtitle { margin: 0; color: var(--muted); }
+      .grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 14px;
+      }
+      .card h2 { margin: 0 0 10px; font-size: 1rem; color: var(--accent); }
+      .line { margin: 6px 0; font-size: 0.95rem; line-height: 1.35; }
+      .contacts { display: grid; gap: 8px; }
+      .contact {
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 10px;
+        background: #fbfdfd;
+      }
+      code { background: #eef3f8; border-radius: 6px; padding: 1px 6px; }
+    </style>
   </head>
   <body>
-    <h1>TypeScript Fundamentals Exercise</h1>
-    <p>Open DevTools console to view the output.</p>
+    <main class="page">
+      <section class="hero">
+        <h1>The Fundamentals - Module 3 Guide 8</h1>
+        <p class="subtitle">
+          Assignment outputs are shown on this page and also with <code>console.log()</code>.
+        </p>
+      </section>
+      <section id="app" class="grid"></section>
+    </main>
+
     <script src="./typescript-exercise.js"></script>
   </body>
 </html>
